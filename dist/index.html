@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>像素风机甲对战</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
+  <script type="module" crossorigin src="assets/index-BA5kJ52W.js"></script>
+  <link rel="stylesheet" crossorigin href="assets/index-CS6fu1Ke.css">
+</head>
+<body>
+  <div id="game-container">
+    <canvas id="gameCanvas"></canvas>
+    
+    <div id="title-screen" class="screen">
+      <div class="title-content">
+        <h1 class="game-title">像素风机甲</h1>
+        <h2 class="game-subtitle">MECHA BATTLE</h2>
+        <div class="blink-text">-- PRESS ENTER TO START --</div>
+        <div class="controls-hint">
+          <div class="control-player">
+            <span class="player-label p1">P1 雷霆战士</span>
+            <span>W A S D 移动 | J 攻击 | K 防御</span>
+          </div>
+          <div class="control-player">
+            <span class="player-label p2">P2 铁壁守卫</span>
+            <span>↑ ← ↓ → 移动 | 1 攻击 | 2 防御</span>
+          </div>
+        </div>
+      </div>
+    </div>
+    
+    <div id="countdown-screen" class="screen hidden">
+      <div class="countdown-number" id="countdown-text">3</div>
+    </div>
+    
+    <div id="victory-screen" class="screen hidden">
+      <div class="victory-content">
+        <h1 class="winner-text" id="winner-text">P1 获胜!</h1>
+        <div class="victory-actions">
+          <button id="restart-btn" class="pixel-btn">再来一局</button>
+          <button id="menu-btn" class="pixel-btn">返回菜单</button>
+        </div>
+      </div>
+    </div>
+    
+    <div id="hud">
+      <div class="hp-container">
+        <div class="hp-bar-wrapper">
+          <span class="player-name p1">雷霆战士</span>
+          <div class="hp-bar">
+            <div class="hp-bar-fill p1" style="width: 100%"></div>
+            <span class="hp-text">100/100</span>
+          </div>
+        </div>
+      </div>
+      <div class="hp-container">
+        <div class="hp-bar-wrapper">
+          <div class="hp-bar">
+            <div class="hp-bar-fill p2" style="width: 100%"></div>
+            <span class="hp-text">120/120</span>
+          </div>
+          <span class="player-name p2">铁壁守卫</span>
+        </div>
+      </div>
+    </div>
+  </div>
+  
+</body>
+</html>
